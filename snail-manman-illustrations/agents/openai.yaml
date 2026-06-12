@@ -1,0 +1,6 @@
+interface:
+  display_name: "慢慢蜗牛配图"
+  short_description: "为中文文章生成清爽有创意、有蜗牛IP「慢慢」的正文配图资产"
+  default_prompt: "Use $snail-manman-illustrations to 为这篇中文文章设计并生成几张慢慢蜗牛正文配图。"
+policy:
+  allow_implicit_invocation: true
